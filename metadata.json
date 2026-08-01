@@ -1,0 +1,6 @@
+{
+  "name": "منوی دیجیتال کافه",
+  "description": "وب‌اپلیکیشن موبایل‌فرست منوی دیجیتال کافه همراه با دسته بندی، اسلایدر محصولات و آفرهای ویژه",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
